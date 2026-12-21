@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>083 Burger | Links</title>
+  <meta name="description" content="083 Burger: cardápio, delivery, WhatsApp, Instagram e localização.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:title" content="083 Burger">
+  <meta property="og:description" content="Cardápio, delivery, WhatsApp e mais.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="profile">
+      <!-- Para usar a logo real: salve como logo.png nesta pasta e troque o <div class="logo"> por
+           <img class="logo" src="logo.png" alt="083 Burger"> -->
+      <div class="logo" aria-hidden="true">083</div>
+      <h1>083 Burger</h1>
+      <p class="bio">Hambúrguer artesanal 🍔🔥</p>
+    </header>
+
+    <!-- ===== LINKS: edite títulos e endereços (href) aqui ===== -->
+    <nav class="links" aria-label="Links">
+      <a class="link link--highlight" href="#" target="_blank" rel="noopener">
+        <span class="icon">🛵</span>
+        <span class="label">Peça pelo delivery</span>
+      </a>
+      <a class="link" href="https://wa.me/5583900000000" target="_blank" rel="noopener">
+        <span class="icon">💬</span>
+        <span class="label">Pedidos pelo WhatsApp</span>
+      </a>
+      <a class="link" href="#" target="_blank" rel="noopener">
+        <span class="icon">📋</span>
+        <span class="label">Cardápio</span>
+      </a>
+      <a class="link" href="https://www.instagram.com/083.burger/" target="_blank" rel="noopener">
+        <span class="icon">📸</span>
+        <span class="label">Instagram</span>
+      </a>
+      <a class="link" href="#" target="_blank" rel="noopener">
+        <span class="icon">📍</span>
+        <span class="label">Como chegar</span>
+      </a>
+    </nav>
+
+    <section class="info">
+      <h2>Horário</h2>
+      <p>Terça a domingo · 18h às 23h</p>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> 083 Burger</p>
+    </footer>
+  </main>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
